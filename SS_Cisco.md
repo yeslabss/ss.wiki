@@ -1,6 +1,6 @@
 # 思科技术学习解决方案
 
-* ## 思科路由交换技术（Routing and Switching）学习解决方案 - RS
+* ## 思科路由交换技术（Routing & Switching）学习解决方案 - RS
 
 * ## 思科运营商技术（Serivce Provider）学习解决方案 - ISP
 
