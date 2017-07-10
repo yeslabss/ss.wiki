@@ -1,4 +1,4 @@
-# [学习解决方案](https://github.com/yeslabss/ss/wiki)
+# [学习解决方案首页](https://github.com/yeslabss/ss/wiki)
 
 ## 华为技术学习解决方案
 
