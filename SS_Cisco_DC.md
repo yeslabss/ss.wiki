@@ -83,6 +83,8 @@
 
 • 实验：Lab02-安装UCSPE。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
+
 【第四门课】
 
 第四门课是数据中心技术架构。
@@ -129,6 +131,8 @@
 
 • 实验：无。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
+
 【第七门课】
 
 第七门课是虚拟化及自动化实现。
@@ -171,6 +175,7 @@
 
 • 实验：Lab10-在DCLOUD上练习UCS Director的初始化部署。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_part_extend.png)
 
 
 * ## 思科DC技术架构图谱
