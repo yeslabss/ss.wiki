@@ -93,6 +93,8 @@
 
   核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_course_system.png)
+
 【配套教材】
 
 |课程|教材|实验|
@@ -186,12 +188,34 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 • 确保学员在获取CCIE证书之外，能够拥有远远超乎证书所能证明的能力。
 
-【课表概要】
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_innovation.png)
 
-|周期|内容|知识点|
+【课表纲要】
+
+|周期|内容|知识点讲解|
 --|--|--|
-第一周<br>DC CCNA|SKDC01（数据中心概述）<br>SKDC02（网络及存储基础）|数据中心发展趋势 – 描述数据中心的需求变化和架构演变<br>数据中心规划设计 – 描述数据中心的设备选型和部署方式<br>数据中心技术升级 – 数据中心互联等特性，也讲解虚拟化自动化等新功能
-SKDC02(网络及存储基础)|DCICN6（数据中心网络入门）|Lab01-安装单机版的N9K模拟器
+第一周<br>基础部分<br>DC CCNA|SKDC01（数据中心概述）<br>SKDC02（网络及存储基础）|数据中心发展趋势 – 描述数据中心的需求变化和架构演变<br>数据中心规划设计 – 描述数据中心的设备选型和部署方式<br>数据中心技术升级 – 数据中心互联等特性，也讲解虚拟化自动化等新功能<br>数据中心网络基础 – 网络的基本概念和高级概念描述<br>数据中心存储基础 – File-Block/Based存储概念，FC/FCoE存储协议介绍<br>数据中心计算基础 – UCS架构介绍
+课后练习|LAB01|安装单机版的N9K模拟器
+第二周<br>基础部分<br>DC CCNA|SKDC03（虚拟化及自动化基础）|虚拟化及部署 – 数据中心网络虚拟化及技术配置，VDC/N1KV/AVC等<br>统一计算系统 – 统一计算系统UCS的介绍<br>自动化及编排 – 数据中心自动化及编排技术介绍，重点为ACI
+课后练习|LAB02|安装UCSPE
+第三周<br>高级部分<br>DC CCNP/IE|SKDC04（数据中心技术架构）|Fabric的演变 – 数据中心二层相关协议介绍，如vPC/FEX/FabricPath等<br>单播和多播 – 单播的三层相关协议，多播的IGMP/PIM协议等<br>OTV在DCI中的应用 – OTV技术原理和解决方案
+课后练习|LAB03|安装EVE，测试FabricPath
+课后练习|Lab04|在EVE中搭建拓扑测试OTV
+第四周<br>高级部分<br>DC CCNP/IE|SKDC05（VXLAN技术精讲）|VXLAN概念讲解及应用部署 – Underlay和Overlay介绍<br>	VXLAN技术详解及EVPN实现 – EVPN介绍，集中式分布式网关的差异<br>VXLAN排错综合示例分析 – 排错分析
+课后练习|LAB05|在EVE拓扑中练习VXLAN部署
+课后练习|Lab06|在EVE拓扑中练习VXLAN-EVPN部署
+第五周<br>高级部分<br>DC CCNP/IE|SKDC06（存储网络架构及服务）|存储架构（网络） - 存储网络基础配置、Domain管理等<br>存储的统一架构 – FCoE和DCB技术及配置分析<br>存储服务 – DeviceAlias, Zoning, NPIV/NPV等技术介绍
+课后练习|无|无
+第六周<br>扩展部分<br>DC CCNP/IE|SKDC07（虚拟化及自动化实现）|NXOS的虚拟化实现 – VDC, VRF, Virtual SW的配置实现<br>NEXUS系列产品架构 – N7K架构讲解，N9K架构讲解<br>SDN/ACI技术入门 – SDN入门，ACI基础，ACI构建
+课后练习|Lab07|在DCLOUD上练习ACI的基本构建
+第七周<br>扩展部分<br>DC CCNP/IE|SKDC08（SDN/ACI技术精讲）|ACI架构分析 – ACI背景，连接，转发，设计，分段，扩展<br>ACI设计与部署 – ACI的Fabric推送，AccessPolicy, TenantDesign等<br>ACI高级应用指南 – ACI监控，增强，架构
+课后练习|Lab08|在DCLOUD上完成ACI的高级实验
+第八周<br>扩展部分<br>DC CCNP/IE|SKDC09（数据中心统一计算部署）|UCS Manager部署及操作 – 统一管理工具介绍<br>UCS Central部署及操作 – 多域管理工具介绍<br>UCS Director部署及操作 – 自动化编排工具介绍
+课后练习|Lab09|在UCSPE上练习Service Profile的部署
+课后练习|Lab10|在DCLOUD上练习UCS Director的部署
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
+
 * ## 思科DC学习服务流程（Step by Step）
 
 * ## 现在就来加入
