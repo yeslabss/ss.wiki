@@ -218,4 +218,6 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 * ## 思科DC学习服务流程（Step by Step）
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_student_services.png)
+
 * ## 现在就来加入
