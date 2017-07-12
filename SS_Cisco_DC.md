@@ -98,17 +98,17 @@
 |课程|教材|实验|
 --|--|--|
 基础部分|（DC CCNA）
-SKDC01，数据中心概述|BRKDCT-2218（数据中心设计）|无
-SKDC02，网络及存储基础|DCICN6（数据中心网络入门）|Lab01-安装单机版的N9K模拟器
-SKDC03，虚拟化及自动化基础|DCICT6（数据中心技术入门）|Lab02-安装UCSPE
+SKDC01<br>数据中心概述|BRKDCT-2218（数据中心设计）|无
+SKDC02<br>网络及存储基础|DCICN6（数据中心网络入门）|Lab01-安装单机版的N9K模拟器
+SKDC03<br>虚拟化及自动化基础|DCICT6（数据中心技术入门）|Lab02-安装UCSPE
 高级部分|（DC CCNP/CCIE）
-SKDC04，数据中心技术架构|DCII6（数据中心技术架构）<br>BRKDCT-2378（vPC最佳实践）<br>BRKDCT-2134（OTV解决方案）<br>BRKDCT-2049（OTV技术原理）|Lab03-安装EVE，测试FabricPath<br>Lab04-在EVE中搭建拓扑测试OTV
-SKDC05，VXLAN技术精讲|BRKDCT-2404（VXLAN部署）<br>BRKDCT-3378（VXLAN详解）<br>BRKSPG-2030（VXLAN排错）|Lab05-在EVE拓扑中练习VXLAN部署<br>Lab06-在EVE拓扑中练习VXLAN-EVPN部署
-SKDC06，存储网络架构及服务|DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|无
+SKDC04<br>数据中心技术架构|DCII6（数据中心技术架构）<br>BRKDCT-2378（vPC最佳实践）<br>BRKDCT-2134（OTV解决方案）<br>BRKDCT-2049（OTV技术原理）|Lab03-安装EVE，测试FabricPath<br>Lab04-在EVE中搭建拓扑测试OTV
+SKDC05<br>VXLAN技术精讲|BRKDCT-2404（VXLAN部署）<br>BRKDCT-3378（VXLAN详解）<br>BRKSPG-2030（VXLAN排错）|Lab05-在EVE拓扑中练习VXLAN部署<br>Lab06-在EVE拓扑中练习VXLAN-EVPN部署
+SKDC06<br>存储网络架构及服务|DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|无
 扩展部分|（DC CCNP/CCIE）
-SKDC07，虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
-SKDC08，SDN/ACI技术精讲|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKACI-2000（ACI基础知识）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
-SKDC09，数据中心统一计算部署|DCUCI6（数据中心统一计算部署）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
+SKDC07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
+SKDC08<br>SDN/ACI技术精讲|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKACI-2000（ACI基础知识）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
+SKDC09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
 
