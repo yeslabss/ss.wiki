@@ -115,7 +115,7 @@ SKDC06<br>存储网络架构及服务|DCII6（数据中心技术架构）<br>BRK
 扩展部分|（DC CCNP/CCIE）
 SKDC07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
 SKDC08<br>SDN/ACI技术精讲|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKACI-2000（ACI基础知识）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
-SKDC09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
+SKDC09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-2025（UCS网络深化）<br>CTHINI-1005（UCS管理）<br>BRKINI-2205（UCS Central）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
 
