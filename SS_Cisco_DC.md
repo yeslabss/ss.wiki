@@ -2,16 +2,19 @@
 
 本解决方案包括：
 
-• 思科DC教学总体目标
+• 思科DC教学总体目标，【发展前景】，【课程对象】，【入学要求】，【技能目标】
 
-• 思科DC课程知识体系
+• 思科DC课程知识体系，【体系概述】，【配套教材】
 
-• 思科DC技术架构图谱
+• 思科DC技术架构图谱，【架构图谱】
 
-• 思科DC课程交付方式
+• 思科DC课程交付方式，【名师坐镇】，【同步课堂】，【课表纲要】
 
-• 思科DC学习服务流程
+• 思科DC学习服务流程，【学员服务第一】
 
+• 现在就来加入，【值得拥有的课程】，【值得依赖的流程】，【值得信任的老师】，【联系方式】
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_innovation.png)
 
 * ## 思科DC教学总体目标
 
@@ -188,7 +191,7 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 • 确保学员在获取CCIE证书之外，能够拥有远远超乎证书所能证明的能力。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_innovation.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
 
 【课表纲要】
 
@@ -270,8 +273,13 @@ YESLAB根据学员所需，秉持“学员服务第一”的信念，按照完�
 
 • 确保学员在获取CCIE证书之外，能够拥有远远超乎证书所能证明的能力。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_aci_automation.png)
+
 【联系方式】
 
+联系电话：
+
+官网网址：
 
 
 
