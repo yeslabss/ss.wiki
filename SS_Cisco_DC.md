@@ -227,7 +227,12 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 YESLAB根据学员所需，秉持“学员服务第一”的信念，按照完善的学员服务流程来为学员学习考证保驾护航。
 
-扫码关注，登录《IT课程家》微信公众号；由“学习”菜单进入，点击“我的”查看会员号；报会员号给课程顾问，开通权限，领取VIP尊享任务；即可开启思科DC学习之旅，详细学习服务流程如下：
+扫码关注，登录《IT课程家》微信公众号；由“学习”菜单进入，点击“我的”查看会员号；报会员号给课程顾问，后台开通套餐权限；由“跟踪”菜单进入，一键领取VIP尊享任务；现在即可开启思科DC学习之旅。
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task1.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task2.png)
+
+详细学习服务流程如下：
 
 |学习步骤|学习服务流程|资料手册|
 :--:|--|--|
