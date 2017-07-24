@@ -19,7 +19,7 @@
 * ### 思科无线
 * ### 思科协作
 * ### [思科数据中心](https://github.com/yeslabss/ss/wiki/SS_Cisco_DC)
-* 1. #### [思科数据中心实验专题](https://github.com/yeslabss/ss/wiki/SS_Cisco_DC_Lab)
+* 1. #### [实验专题](https://github.com/yeslabss/ss/wiki/SS_Cisco_DC_Lab)
 
 ## 开源技术学习解决方案
 
