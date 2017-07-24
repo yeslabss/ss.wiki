@@ -7,9 +7,9 @@
 （作者：刘斌）
 
 ## 经验二 使用ESXi来做实验的注意点
-* ESXI下运行N9K ova注意防火墙放行串口使用网络策略，否则crt无法telnet。
+* ESXi下运行N9K OVA注意防火墙放行串口使用网络策略，否则crt无法telnet。
 （作者：刘斌）
-* 由于笔记本性能不足装在了ESXi上，串行接口设置略有不同，具体可见[官方文档](http://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/210870-Configure-Serial-Port-Access-to-NX-OSv-9.html)
+* 由于笔记本性能不足装在了ESXi上，串行接口设置略有不同，具体可见[官方文档](http://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/210870-Configure-Serial-Port-Access-to-NX-OSv-9.html)。
 （作者：葛晨龙）
 
 ## 经验三 使用WORKSTATION来做实验的注意点
@@ -21,11 +21,11 @@
 （作者：黄海林）
 * Workstation界面停留在image hash状态，这是正常情况。CLI界面只能通过CRT软件进入。
 （作者：沈晖）
-* 我发现我SECURECRT及PUTTY都是可以登录，PIPE设置的端口的。
+* 我发现我SECURECRT及PUTTY都是可以登录，piped设置的端口的。
 （作者：卢勇）
-* Putty在连接piped.exe的情况下，会把单次的回车按键转换成2次回车按键。所以在首次进入nxos CLI时通不过管理员密码设置，从而进入失败 。
+* Putty在连接piped.exe的情况下，会把单次的回车按键转换成2次回车按键。所以在首次进入nxos CLI时通不过管理员密码设置，从而进入失败。
 （作者：沈晖）
-* 命令行界面若出现字符输入重复显示的解决办法如下：打开SecureCRT软件，选项—全局选项—常规—默认的会话设置—编辑默认的设置—连接—-右侧的协议选择为Telnet。在左侧，选择telnet，在右侧的高级框里“强制每次一个字符模式”勾上，确定。重启CRT。
+* 命令行界面若出现字符输入重复显示的解决办法如下：打开SecureCRT软件，选项—全局选项—常规—默认的会话设置—编辑默认的设置—连接—右侧的协议选择为Telnet。在左侧，选择telnet，在右侧的高级框里“强制每次一个字符模式”勾上，确定。重启CRT。
 （作者：多杰）
 * Nexus 9000v虚机启动初期，SecureCRT上不会看到任何显示，直到虚拟机在虚机平台中的内存初始化完成后才会有启动滚动信息显示。
 （作者：邓浩）
@@ -37,7 +37,7 @@
 （作者：陈志恒）
 
 ## 经验六 如何避免进入loader状态
-* N9K的默认重启往往bin文件加载失败，会进入Loader>的界面 ，需要dir找到bin文件所在位置 ，并用boot bootflash:nxos.7.0.3.I5.2.bin手动 加载。
+* N9K的默认重启往往bin文件加载失败，会进入Loader>的界面，需要dir找到bin文件所在位置，并用boot bootflash:nxos.7.0.3.I5.2.bin手动 加载。
 （作者：沈晖）
 * 必须手工敲boot nxos命令，否则每次开机都需要手工boot一次。
 （作者：康增洪）
