@@ -72,4 +72,14 @@
 * 登录后
  ![登录后](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-4.png)
 
+## UCSPE可以作Start-up Inventory的测试，用于模拟硬件选型（供稿：黄海林）
 
+* 硬件选型
+![硬件选型](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-5.png)
+
+## UCSPE启动后的CLUSTER完整性测试，用命令行界面来检查（供稿：黄海林）
+
+* 集群检查
+![集群检查](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-6.png)
+
+## UCS
