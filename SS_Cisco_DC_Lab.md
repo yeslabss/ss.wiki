@@ -11,6 +11,8 @@
 （作者：刘斌）
 * 由于笔记本性能不足装在了ESXi上，串行接口设置略有不同，具体可见[官方文档](http://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/210870-Configure-Serial-Port-Access-to-NX-OSv-9.html)。
 （作者：葛晨龙）
+* ESXi上对虚拟机进行配置，添加串行端口，选择“连接/使用网络/端口URI: telnet://x.x.x.x:2000",TELNET的时候连接到这个x.x.x.x的port 2000就OK，但是别忘了，ESXi上针对host的“配置”页面中，选中“安全配置文件”，要把“通过网络连接的虚拟机串行端口”这一项放行。
+（作者：杜文阔）
 
 ## 经验三 使用WORKSTATION来做实验的注意点
 * Nexus 9000v的虚机导入Workstation虚机平台后，不要点击：“升级此虚拟机” 选项。否则，会导致出现无法引导现象并进入loader状态。
