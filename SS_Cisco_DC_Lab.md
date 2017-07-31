@@ -82,4 +82,10 @@
 * 集群检查
 ![集群检查](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-6.png)
 
+## 本实验心得（作者：柳翔）
+* 1）两个版本均需Java，只是UCS Manager 3.1.2版本可不用Java登陆
+* 2）虚拟机常用快照功能，方便状态初始化和还原
+* 3）内网环境（IP网段）有变化，管理IP也会变，需要同步添加Java白名单
+* 4）两个版本UCS操作差异较大，建议练熟一个版本后再练习另一个版本
+
 ## UCS
