@@ -54,6 +54,22 @@
 * 由于EVE为Bare-Metal方式安装，启动速度快，期望减少ESXi或Workstation的资源占用。安装后加装EVE客户端或者直接telnet EVE的IP地址+端口即可打开设备Console，端口32769即是EVE里第一台设备，32770即第二台设备，以此类推。
 （作者：王锐）
 
+# Lab02 经验汇总
 
+## 2.2.2版本下的登录前后界面（供稿：杜文阔）
+
+* 登录入口
+![登录入口](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-1.png)
+
+* 登录后
+ ![登录后](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-2.png)
+
+## 3.1.2版本下的登录前后界面（供稿：杜文阔）
+
+* 登录入口
+![登录入口](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-3.png)
+
+* 登录后
+ ![登录后](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-4.png)
 
 
