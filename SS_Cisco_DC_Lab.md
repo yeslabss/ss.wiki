@@ -84,7 +84,7 @@
 
 ## 3.1.2版本中，使用了FI-6332-16UP，需要分块进行端口属性处理，而且是FC在左，ETH在右，和此前2.2版本相反（供稿：周超）
 
-* 分块处理
+* 分块处理（补充by老余：详见“BRKINI-2025/UCS网络深化”这个文档的第16页）
 ![分块处理](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-7.png)
 
 ## 本实验其他心得（作者：柳翔）
