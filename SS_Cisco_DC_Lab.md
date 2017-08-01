@@ -82,7 +82,12 @@
 * 集群检查
 ![集群检查](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-6.png)
 
-## 本实验心得（作者：柳翔）
+## 3.1.2版本中，使用了FI-6332-16UP，需要分块进行端口属性处理，而且是FC在左，ETH在右，和此前2.2版本相反（供稿：周超）
+
+* 分块处理
+![分块处理](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/Lab02-7.png)
+
+## 本实验其他心得（作者：柳翔）
 * 1）两个版本均需Java，只是UCS Manager 3.1.2版本可不用Java登陆
 * 2）虚拟机常用快照功能，方便状态初始化和还原
 * 3）内网环境（IP网段）有变化，管理IP也会变，需要同步添加Java白名单
