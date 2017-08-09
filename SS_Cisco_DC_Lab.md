@@ -21,12 +21,14 @@
 ## 经验四 如何登录到配置界面
 * 正常情况下，OVA打开后是不能直接用命令行交互的，需要TELNET登录来运行。
 （作者：黄海林）
-* Workstation界面停留在image hash状态，这是正常情况。CLI界面只能通过CRT软件进入。
+* Workstation界面停留在image hash状态，这是正常情况。CLI界面只能通过TELNET(CRT)软件进入。
 （作者：沈晖）
 * 我发现我SECURECRT及PUTTY都是可以登录，piped设置的端口的。
 （作者：卢勇）
 * Putty在连接piped.exe的情况下，会把单次的回车按键转换成2次回车按键。所以在首次进入nxos CLI时通不过管理员密码设置，从而进入失败。
 （作者：沈晖）
+* Putty需要更改配置，取消telnet下“Return key sends Telnet New Line instead of ^M”。否则每次按回车键输入2次回车。
+（作者：顾小艺）
 * 命令行界面若出现字符输入重复显示的解决办法如下：打开SecureCRT软件，选项—全局选项—常规—默认的会话设置—编辑默认的设置—连接—右侧的协议选择为Telnet。在左侧，选择telnet，在右侧的高级框里“强制每次一个字符模式”勾上，确定。重启CRT。
 （作者：多杰）
 * Nexus 9000v虚机启动初期，SecureCRT上不会看到任何显示，直到虚拟机在虚机平台中的内存初始化完成后才会有启动滚动信息显示。
