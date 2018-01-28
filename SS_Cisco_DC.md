@@ -1,17 +1,13 @@
 # 思科数据中心(DC)学习解决方案暨CCIE考试指南
-## 祝贺YESLAB同学在DC2.0的CCIE考试中连续取得各考试版本一次PASS的佳绩
+### 祝贺YESLAB的同学们在DC2.0的CCIE各版本考试中连续取得一次PASS的佳绩
 
 本解决方案包括：
 
 • 思科DC教学总体目标，【发展前景】，【课程对象】，【入学要求】，【技能目标】
 
-• 思科DC课程知识体系，【体系概述】，【配套教材】
+• 知识体系及服务流程，【课程体系】，【课程家平台助力】，【名师坐镇】
 
-• 思科DC技术架构图谱，【架构图谱】
-
-• 思科DC课程交付方式，【名师坐镇】，【同步课堂】，【课表纲要】
-
-• 思科DC学习服务流程，【学员服务第一】
+• CCIE考试指南，【考试拓扑及考题分析】，【DC1全真练习环境】，【DC2全真练习环境】
 
 • 现在就来加入，【值得拥有的课程】，【值得依赖的流程】，【值得信任的老师】，【联系方式】
 
@@ -55,68 +51,54 @@
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_current_gap.png)
 
-* ## 思科DC课程知识体系
+* ## 知识体系及服务流程
 
-【体系概述】
+【课程体系】
 
 整个思科DC2.0的课程知识体系由三大部分构成，分别是基础部分（CCNA），高级部分（CCNP/CCIE），以及扩展部分（CCNP/CCIE）。
 
 总共涉及9门必修课，分别是：
 
-• SKDC01：数据中心概述。
+• 基础部分
 
-  核心内容：数据中心的发展趋势、规划设计、以及技术升级。
+SKSZ01：数据中心概述。核心内容：数据中心的发展趋势、规划设计、以及技术升级。
 
-• SKDC02：网络及存储基础。
+SKSZ02：网络及存储基础。核心内容：数据中心网络基础、存储基础、以及计算基础。
 
-  核心内容：数据中心网络基础、存储基础、以及计算基础。
+SKSZ03：虚拟化及自动化基础。核心内容：数据中心的虚拟化及部署、统一计算系统、自动化及编排。
 
-• SKDC03：虚拟化及自动化基础。
+• 高级部分
 
-  核心内容：数据中心的虚拟化及部署、统一计算系统、自动化及编排。
+SKSZ04：数据中心技术架构。核心内容：Fabric的演变、单播和多播相关协议、以及OTV在DCI中的应用。
 
-• SKDC04：数据中心技术架构。
+SKSZ05：VXLAN技术精讲。核心内容：VXLAN概念讲解及应用部署、VXLAN技术详解及EVPN实现、VXLAN的流程化及案例化展示。
 
-  核心内容：Fabric的演变、单播和多播相关协议、以及OTV在DCI中的应用。
+SKSZ06：存储网络架构及服务。核心内容：存储架构（网络）、存储的统一架构、以及存储服务。
 
-• SKDC05：VXLAN技术精讲。
+• 扩展部分
 
-  核心内容：VXLAN概念讲解及应用部署、VXLAN技术详解及EVPN实现、VXLAN排错的综合示例分析。
+SKSZ07：虚拟化及自动化实现。核心内容：NXOS的虚拟化实现、NEXUS系列产品架构、SDN/ACI技术入门。
 
-• SKDC06：存储网络架构及服务。
+SKSZ08：SDN/ACI技术精讲。核心内容：ACI架构分析、ACI设计与部署、ACI高级应用指南。
 
-  核心内容：存储架构（网络）、存储的统一架构、以及存储服务。
+SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
 
-• SKDC07：虚拟化及自动化实现。
-
-  核心内容：NXOS的虚拟化实现、NEXUS系列产品架构、SDN/ACI技术入门。
-
-• SKDC08：SDN/ACI技术精讲。
-
-  核心内容：ACI架构分析、ACI设计与部署、ACI高级应用指南。
-
-• SKDC09：数据中心统一计算部署。
-
-  核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_course_system.png)
-
-【配套教材】
+• 课程安排如下
 
 |课程|教材|实验|
 --|--|--|
 基础部分|（DC CCNA）
-SKDC01<br>数据中心概述|BRKDCT-2218（数据中心设计）|无
-SKDC02<br>网络及存储基础|DCICN6（数据中心网络入门）|Lab01-安装单机版的N9K模拟器
-SKDC03<br>虚拟化及自动化基础|DCICT6（数据中心技术入门）|Lab02-安装UCSPE
+第一周<br>SKSZ01<br>数据中心概述|BRKCRT-1602（DC-CCNA概要）<br>BRKDCN-2218（数据中心设计）|Lab01-安装单机版的N9K模拟器
+第二周<br>SKSZ02<br>网络及存储基础|DCICN6（数据中心网络入门）|Lab02-安装UCSPE
+第三周<br>SKSZ03<br>虚拟化及自动化基础|DCICT6（数据中心技术入门）|Lab03-安装EVE，测试FabricPath<br>考试导航：DC2.0考试Overview
 高级部分|（DC CCNP/CCIE）
-SKDC04<br>数据中心技术架构|DCII6（数据中心技术架构）<br>BRKDCT-2378（vPC最佳实践）<br>BRKDCT-2134（OTV解决方案）<br>BRKDCT-2049（OTV技术原理）|Lab03-安装EVE，测试FabricPath<br>Lab04-在EVE中搭建拓扑测试OTV
-SKDC05<br>VXLAN技术精讲|BRKDCT-2404（VXLAN部署）<br>BRKDCT-3378（VXLAN详解）<br>BRKSPG-2030（VXLAN排错）|Lab05-在EVE拓扑中练习VXLAN部署<br>Lab06-在EVE拓扑中练习VXLAN-EVPN部署
-SKDC06<br>存储网络架构及服务|DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|无
+第四周<br>SKSZ04<br>数据中心技术架构|DCII6（数据中心技术架构）<br>BRKDCT-2378（vPC最佳实践）<br>BRKDCT-2134（OTV解决方案）<br>BRKIPM-1261（组播介绍）|Lab04-在EVE中搭建拓扑测试OTV
+第五周<br>SKSZ05<br>VXLAN技术精讲|BRKDCT-2049（OTV技术原理）<br>BRKDCN-2404（VXLAN部署）<br>BRKDCN-3378（VXLAN详解）<br>LTRDCT-2223（VXLAN案例化展示）|Lab05-在EVE拓扑中练习VXLAN部署
+第六周<br>SKSZ06<br>存储网络架构及服务|DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|Lab06-在EVE拓扑中练习VXLAN-EVPN部署<br>考试导航：DC2.0考试中的LAN/SAN部分讲解
 扩展部分|（DC CCNP/CCIE）
-SKDC07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
-SKDC08<br>SDN/ACI技术精讲|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKACI-2000（ACI基础知识）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
-SKDC09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-2025（UCS网络深化）<br>CTHINI-1005（UCS管理）<br>BRKINI-2205（UCS Central）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
+第七周<br>SKSZ07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
+第八周<br>SKSZ08<br>SDN/ACI技术精讲|BRKACI-1001（ACI入门）<br>BRKACI-3101（ACI深入讨论）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
+第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-1005（UCS Architecture）<br>BRKINI-2025（UCS网络深化）<br>CTHINI-1005（UCS管理）<br>BRKINI-2205（UCS Central）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署<br>考试导航：DC2.0考试中的ACI/UCS部分讲解
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
 
