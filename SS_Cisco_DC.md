@@ -102,59 +102,7 @@ SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
 
-* ## 思科DC技术架构图谱
-
-【架构图谱】
-
-YESLAB的思科DC学习解决方案里有一大特色，是通过WIKI的办法共享和共建“IT技术架构图谱”。
-
-“IT技术架构图谱”的概念是指将复杂的技术体系拆分成无数个更易于掌握的小学习单元，并使用图谱的方式展示出来。这个展示的效果突出了不同知识点之间的相互关联，也更容易让学员在学习过程中弄清楚某个技术概念的来龙去脉。
-
-YESLAB率先借助WIKI搭建了知识共享平台以承载“IT技术架构图谱”。此处更是借补充和完善图谱的机会来打造出一个协同学习共同进步的社交氛围，学员们将自己的学习心得整理出来，通过WIKI的方式来提交贡献，一定可以在知识积累的过程中找到学习的捷径和乐趣。
-
-“IT技术架构图谱”在思科DC2.0这个主干上有五个分支，分别是：
-
-• 网络架构
-
-• SDN及自动化
-
-• 存储架构
-
-• 统一计算
-
-• 云计算及虚拟化
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_route-map.png)
-
-每一个分支代表在思科数据中心领域一个比较重要的研究方向。分支向上生长后，每个技术细节都会沿着技术、部署、排错三个维度延展开来，使得整个技术体系显得更为蓬勃更有生机。
-
-以VXLAN为例，分技术、部署、排错三个横向分支。
-
-技术这个分支里面再细分，又包括技术背景、封装标准、地址学习、网关等等细节。
-
-拿地址学习来再细分，就是数据面学习、转发面学习等。
-
-拿转发面学习来再细分，就包含了BGP-EVPN这个知识点。
-
-看到这里，我们就知道了学习中的一个难点“BGP-EVPN”，它是属于转发面学习的技术。而且我们在学习过程中需要了解BGP-EVPN在条目更新的时候TYPE2和TYPE5的区别。
-
-新的学习时代已经来临，社会需要更多具有创新精神的复合型人才，只会静止地学习已经不可能让学员能站得更高。如何更好地证明自己，如何更好地宣传自己，YESLAB打造的“IT技术架构图谱”为大家提供了一个展现能力的平台。
-
-学员们可以在学习过程中利用WIKI系统将知识更为精细地梳理出来，所有素材汇聚一起，最终我们就能用脑图描绘出一棵属于所有思科数据中心学员的参天大树。
-
-“IT技术架构图谱”的WIKI地址[详见链接](https://github.com/array-it/IT-Route-Map/wiki/IT_DC)。
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_tree_vxlan.png)
-
-* ## 思科DC课程交付方式
-
-【名师坐镇】
-
-YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
-
-【同步课堂】
+【课程家平台助力】
 
 • 课堂讲授面向思科全新的DC2.0考试大纲，9门必修课，做到考点全覆盖。
 
@@ -178,39 +126,27 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
 
-【课表纲要】
+【名师坐镇】
 
-|课程计划|内容|知识点讲解|
---|--|--|
-第一周<br>基础部分<br>DC CCNA|SKDC01（数据中心概述）<br>SKDC02（网络及存储基础）|数据中心发展趋势 – 描述数据中心的需求变化和架构演变<br>数据中心规划设计 – 描述数据中心的设备选型和部署方式<br>数据中心技术升级 – 数据中心互联等特性，也讲解虚拟化自动化等新功能<br>数据中心网络基础 – 网络的基本概念和高级概念描述<br>数据中心存储基础 – File-Block/Based存储概念，FC/FCoE存储协议介绍<br>数据中心计算基础 – UCS架构介绍
-课后练习|LAB01|安装单机版的N9K模拟器
-第二周<br>基础部分<br>DC CCNA|SKDC03（虚拟化及自动化基础）|虚拟化及部署 – 数据中心网络虚拟化及技术配置，VDC/N1KV/AVC等<br>统一计算系统 – 统一计算系统UCS的介绍<br>自动化及编排 – 数据中心自动化及编排技术介绍，重点为ACI
-课后练习|LAB02|安装UCSPE
-第三周<br>高级部分<br>DC CCNP/IE|SKDC04（数据中心技术架构）|Fabric的演变 – 数据中心二层相关协议介绍，如vPC/FEX/FabricPath等<br>单播和多播 – 单播的三层相关协议，多播的IGMP/PIM协议等<br>OTV在DCI中的应用 – OTV技术原理和解决方案
-课后练习|LAB03|安装EVE，测试FabricPath
-课后练习|Lab04|在EVE中搭建拓扑测试OTV
-第四周<br>高级部分<br>DC CCNP/IE|SKDC05（VXLAN技术精讲）|VXLAN概念讲解及应用部署 – Underlay和Overlay介绍<br>	VXLAN技术详解及EVPN实现 – EVPN介绍，集中式分布式网关的差异<br>VXLAN排错综合示例分析 – 排错分析
-课后练习|LAB05|在EVE拓扑中练习VXLAN部署
-课后练习|Lab06|在EVE拓扑中练习VXLAN-EVPN部署
-第五周<br>高级部分<br>DC CCNP/IE|SKDC06（存储网络架构及服务）|存储架构（网络） - 存储网络基础配置、Domain管理等<br>存储的统一架构 – FCoE和DCB技术及配置分析<br>存储服务 – DeviceAlias, Zoning, NPIV/NPV等技术介绍
-课后练习|无|无
-第六周<br>扩展部分<br>DC CCNP/IE|SKDC07（虚拟化及自动化实现）|NXOS的虚拟化实现 – VDC, VRF, Virtual SW的配置实现<br>NEXUS系列产品架构 – N7K架构讲解，N9K架构讲解<br>SDN/ACI技术入门 – SDN入门，ACI基础，ACI构建
-课后练习|Lab07|在DCLOUD上练习ACI的基本构建
-第七周<br>扩展部分<br>DC CCNP/IE|SKDC08（SDN/ACI技术精讲）|ACI架构分析 – ACI背景，连接，转发，设计，分段，扩展<br>ACI设计与部署 – ACI的Fabric推送，AccessPolicy, TenantDesign等<br>ACI高级应用指南 – ACI监控，增强，架构
-课后练习|Lab08|在DCLOUD上完成ACI的高级实验
-第八周<br>扩展部分<br>DC CCNP/IE|SKDC09（数据中心统一计算部署）|UCS Manager部署及操作 – 统一管理工具介绍<br>UCS Central部署及操作 – 多域管理工具介绍<br>UCS Director部署及操作 – 自动化编排工具介绍
-课后练习|Lab09|在UCSPE上练习Service Profile的部署
-课后练习|Lab10|在DCLOUD上练习UCS Director的部署
+YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
 
-* ## 思科DC学习服务流程（Step by Step）
+* ## CCIE考试指南
 
-【学员服务第一】
+【考试拓扑及考题分析】
 
-YESLAB根据学员所需，秉持“学员服务第一”的信念，按照完善的学员服务流程来为学员学习考证保驾护航。
+建设中。
 
-扫码关注，登录《课程家》微信公众号；由“学习”菜单进入，点击“我的”查看会员号；报会员号给课程顾问，后台开通套餐权限；由“跟踪”菜单进入，一键领取VIP尊享任务；现在即可开启思科DC学习之旅。
+【DC1全真练习环境】
+
+建设中。
+
+【DC2全真练习环境】
+
+建设中。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task1.png)
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task2.png)
