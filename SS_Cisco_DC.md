@@ -132,8 +132,6 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
-
 * ## CCIE考试指南
 
 【考试拓扑及考题分析】
@@ -148,10 +146,9 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 建设中。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task1.png)
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_itkcj_task2.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
 
-详细学习服务流程如下：
+详细学习服务流程如下：（更新中）
 
 |学习步骤|学习服务流程|资料手册|
 :--:|--|--|
@@ -164,7 +161,7 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 第七步  |进入针对华为的面试辅导阶段|配合流程第七步<br>查看任务内的面试预约指导文档及视频<br>联系导师，获取针对华为的面试辅导相关视频及文档资料
 第八步  |参加考试，成功PASS！|配合流程第八步，大功告成！<br>汇总截图、战报等考试相关信息。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_student_services.png)
+
 
 * ## 现在就来加入
 
