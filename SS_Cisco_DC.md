@@ -138,6 +138,8 @@ http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404a
 
  3，学习标配：8G内存笔记本+WIN7(64bit)+24/32G内存台式机（安装ESXi6）。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_SKSZ_02.png)
+
 • 第三招式，入门
 
  1，其他任务按ABC分别对应CCNA/CCNP/CCIE三个层次，建议循序渐进地学习。
@@ -162,7 +164,7 @@ http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404a
 
  3，所有学员都可将学习心得用视频或文字的方式提交上来，优秀作品将被展示出来。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_SKSZ_02.jpg)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
  
 • 第六招式，进化
 
@@ -184,9 +186,7 @@ http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404a
 
  9，针对战报更新，导师会组织版本讲解课，阶段六即为上课时录制的相应视频。本阶段还提供CHECKLIST表格来帮助大家完成考前最后的核查。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
-
-最后，从入门到放弃，与从入门到不放弃，仅一字之差，这是两种境界。
+• 最后，从入门到放弃，与从入门到不放弃，仅一字之差，这是两种境界。
 
  ** 寄语没有在第一次顺利通过考试的同学，人生并不会因此惨淡，宝剑锋从磨砺出。
 
@@ -196,16 +196,15 @@ http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404a
 
 【名师坐镇】
 
-YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
-
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
+
+YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
 
 * ## CCIE考试指南
 
 【考试拓扑及考题分析】
 
-建设中。
-
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_TOPO.png)
 
 【DC1全真练习环境】
 
@@ -216,21 +215,6 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 建设中。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
-
-详细学习服务流程如下：（更新中）
-
-|学习步骤|学习服务流程|资料手册|
-:--:|--|--|
-第一步  |进入《思科DC专享学习跟踪任务》<br>查看入学须知|配合流程第一步<br>在入学须知指导下，下载资料包，并检查资料完整性<br>包括：教材、配套读物、实验拓扑、实验工具等
-第二步  |根据课表安排，进入NA/NP/IE听课阶段<br>a，上课扫码签到<br>b，完成老师布置的实验作业<br>c，课后在专用板块交流技术问题（升级中）|配合流程第二步<br>了解上课所在的各种群（微信群、QQ群等）的群号<br>联系课程顾问或者导师，也可以在群里获取上课的课表<br>知道上课的时间和方式，如远程课堂的链接等等
-第三步  |进入相关学习任务，播放视频<br>对课堂内容进行复习和预习<br>a，《思科DC随堂课程视频任务》<br>b，《思科DC实验练习指导视频任务》<br>c，《思科DC增值课程视频任务》-需付费|配合流程第三步<br>课程视频在《IT课程家》相关任务内，可在线播放<br>部分课件也在《IT课程家》相关任务内，和视频配套
-第四步  |参加LAB备考前考核<br>若考核未通过，继续针对前面课程加强学习<br>笔试考试预约|配合流程第四步<br>查看任务内的笔试考试预约指导文档及视频<br>联系导师，获取笔试资料库
-第五步  |考核通过，进入LAB备考阶段<br>a，机架练习<br>b，作业检查<br>c，LAB考试预约|配合流程第五步<br>查看任务内的LAB考试预约指导文档及视频<br>联系导师，获取LAB辅导相关视频及文档资料
-第六步  |考前心理辅导|配合流程第六步<br>按《考前CHECKLIST》表格做针对性检查<br>以保证万无一失
-第七步  |进入针对华为的面试辅导阶段|配合流程第七步<br>查看任务内的面试预约指导文档及视频<br>联系导师，获取针对华为的面试辅导相关视频及文档资料
-第八步  |参加考试，成功PASS！|配合流程第八步，大功告成！<br>汇总截图、战报等考试相关信息。
-
-
 
 * ## 现在就来加入
 
