@@ -226,11 +226,11 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 【DC1全真环境】
 
-建设中。
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_DC1.png)
 
 【DC2全真环境】
 
-建设中。
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_DC2.png)
 
 【如何备考】
 
