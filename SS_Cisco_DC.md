@@ -5,9 +5,9 @@
 
 • 思科DC教学总体目标，【发展前景】，【课程对象】，【入学要求】，【技能目标】
 
-• 知识体系及服务流程，【课程体系】，【课程家平台助力】，【名师坐镇】
+• 知识体系及服务流程，【课程体系】，【课表】，【课程家平台助力】，【名师坐镇】
 
-• CCIE考试指南，【考试拓扑及考题分析】，【DC1全真练习环境】，【DC2全真练习环境】
+• CCIE考试指南，【考试拓扑】，【DC1全真环境】，【DC2全真环境】，【如何备考】
 
 • 现在就来加入，【值得拥有的课程】，【值得依赖的流程】，【值得信任的老师】，【联系方式】
 
@@ -84,6 +84,8 @@ SKSZ08：SDN/ACI技术精讲。核心内容：ACI架构分析、ACI设计与部�
 SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
+
+【课表】
 
 • 课程安排如下
 
@@ -202,17 +204,19 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 
 * ## CCIE考试指南
 
-【考试拓扑及考题分析】
+【考试拓扑】
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_TOPO.png)
 
-【DC1全真练习环境】
+【DC1全真环境】
 
 建设中。
 
-【DC2全真练习环境】
+【DC2全真环境】
 
 建设中。
+
+【如何备考】
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
 
