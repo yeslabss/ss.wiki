@@ -83,6 +83,8 @@ SKSZ08：SDN/ACI技术精讲。核心内容：ACI架构分析、ACI设计与部�
 
 SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
+
 • 课程安排如下
 
 |课程|教材|实验|
@@ -100,40 +102,47 @@ SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操
 第八周<br>SKSZ08<br>SDN/ACI技术精讲|BRKACI-1001（ACI入门）<br>BRKACI-3101（ACI深入讨论）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
 第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-1005（UCS Architecture）<br>BRKINI-2025（UCS网络深化）<br>CTHINI-1005（UCS管理）<br>BRKINI-2205（UCS Central）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署<br>考试导航：DC2.0考试中的ACI/UCS部分讲解
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
-
 【课程家平台助力】
 
 • 通过YESLAB独家打造的学习解决方案平台-《课程家》助力，打开微信就能开始你的学习之旅。
 
-• 登录微信《课程家》，领取学习任务，全程跟踪学习进度，与导师及同学互动（详情需咨询课程顾问）。
-
-• 100+小时的学习视频（随堂视频免费，精品视频收费）。Python/OpenStack ... 应有尽有。
+• 登录微信《课程家》，领取学习任务，100+小时的学习视频，全程跟踪学习进度，与导师及同学互动（详情需咨询课程顾问）。
 
 • 在专业导师的带领下，大量实验，精准备考，更快获取证书，更好地完成自身知识体系的搭建。
 
-• 为满足广大发烧友对技术无止境的追求，《课程家》里将不断提供的前沿技术选修课。
+• 为满足广大发烧友对技术无止境的追求，《课程家》里将不断提供的前沿技术选修课，Python/OpenStack ... 应有尽有。
 
 • 确保学员在获取CCIE证书之外，能够拥有远远超乎证书所能证明的能力。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_SKSZ_01.png)
 
-学习流程，从入门到不放弃，帮助大家总结了六脉神剑六大招式（2018.01更新）。
+下面帮助大家总结一下学习流程，简称为六脉神剑。
+
+学习流程，从入门到不放弃，六大招式（2018.01更新）
 
 • 第一招式，了解
+
  1，点击百度脑图链接：
-http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404ae98。
+http://naotu.baidu.com/file/8e8e590fb8bf56f213b9aa1a0b7acf27?token=ec8566340404ae98
+
  2，里面列出三大模块，分别是：课程体系、技术挖掘（即知识点梳理）、WIKI（GITHUB WIKI）。
+
  3，在WIKI中，详细书写了教学目标、课程规划、学习流程、课表更新信息，并不断更新。
 
 • 第二招式，准备
+
  1，在每一个班级里面都有对应的学习套餐，每个套餐又由任务构成。
+
  2，找到000-资料领取这个任务，根据里面的链接下载资料，包括： 学习资料（教材），配套读物（教辅），LAB-EXPORTED（拓扑）， EVE-NG相关（环境），工具打包（工具），其他资料按需陆续提供。
+
  3，学习标配：8G内存笔记本+WIN7(64bit)+24/32G内存台式机（安装ESXi6）。
 
 • 第三招式，入门
+
  1，其他任务按ABC分别对应CCNA/CCNP/CCIE三个层次，建议循序渐进地学习。
+
  2，在每一个层次中，又分别通过01，02，03等来标记任务类别，任务类别包括01-随堂（用于课后复习），02-精讲（用于课前预习）。另外就是03-实验（用于完成实验练习）。特别针对IE版本，会有04任务。
+
  3，当然，购买了不同班级会呈现不同套餐，套餐里面的任务也会不同。
 
 • 第四招式，互动
