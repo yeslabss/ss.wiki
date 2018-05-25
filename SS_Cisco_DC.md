@@ -7,7 +7,7 @@
 
 • 课程体系，【大纲】，【课表】，【学习流程】，【《课程家》助力】
 
-• CCIE考试指南，【考试拓扑及分析】，【DC1全真环境】，【DC2全真环境】，【如何备考】
+• 考试指南，【考试介绍】，【DC1全真环境】，【DC2全真环境】，【如何备考】
 
 • 现在就来加入，【值得拥有的课程】，【值得依赖的流程】，【值得信任的老师】，【联系方式】
 
@@ -175,23 +175,9 @@ IE备考衔接阶段|（DC CCIE）
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz03.png)
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz04.png)
 
-
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
- 
-
-
-【名师坐镇】
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
-
-YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
-
 * ## CCIE考试指南
 
-【考试拓扑及分析】
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_TOPO.png)
+【考试介绍】
 
 • 考试分为两个阶段，阶段一是诊断部分（考试一小时），阶段二是配置排错部分（考试七小时）。
 
@@ -208,6 +194,8 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
  4，第四大题考核数据中心的自动化及编排技术。要求用到Python脚本和UCSD编排工具。
 
  5，第五大题和第二大题一样是ACI部分，侧重于考核考生对APIC-DC的策略部署的理解。
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_LAB_TOPO.png)
 
 • 总的来说，阶段二要考核考生是否具备数据中心级别的部署能力和排错能力。其中数据中心1（简称DC1）考核对传统752架构和融合架构的掌握，所以有NEXUS7K-5K-2K等设备的同时，也有UCS-B-C系列的设备、UCS-C等软件。而数据中心2（简称DC2）考核对新型SDN管理下的ACI架构的掌握，所以有NEXUS9K等设备，搭建CLOS网络，也有APIC服务器，并且有SDN控制器和VCENTER的集成，并和L4-7层等应用设备如ASAV的集成。最后，两个数据中心要互通，实验跨站点的大二层通信，同时使用UCS-D作为云计算编排软件做策略下发，完成自动化部署的工作。
 
@@ -281,6 +269,18 @@ YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场�
 • 确保学员在获取CCIE证书之外，能够拥有远远超乎证书所能证明的能力。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_aci_automation.png)
+
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
+ 
+
+
+【名师坐镇】
+
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/laoyu.jpg)
+
+YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
+
 
 【联系方式】
 
