@@ -170,10 +170,11 @@ IE备考衔接阶段|（DC CCIE）
 
 • 《课程家》里将不断提供前沿技术选修课，SDN/DNA、人工智能、大数据、云计算等领域的知识应有尽有，满足广大发烧友对技术无止境的追求。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_SKSZ_01.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz01.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz02.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz03.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz04.png)
 
-
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/KCJ_SKSZ_02.png)
 
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
