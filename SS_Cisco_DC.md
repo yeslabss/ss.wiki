@@ -33,8 +33,6 @@
 
 • 有相关领域工作经验的社会人士可直接跟班学习。
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_automation_orchestration.png)
-
 【学习后能力具备】
 
 本课程设计能满足学员学习完成后考取思科DC CCIE认证的目标。
@@ -106,6 +104,8 @@ SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操
 IE备考衔接阶段|（DC CCIE）
 第十周<br>总复习|1，LAB考试分析<br>2，备考方式介绍<br>3，备考流程介绍
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_automation_orchestration.png)
+
 【学习流程】
 
 • 1，参照下图的“入学基础”；
@@ -128,7 +128,7 @@ IE备考衔接阶段|（DC CCIE）
 
 如图所述，学员根据流程指引，step by step地执行各阶段环节，阅读资料，强化练习，充分讨论。
 
-• 6，参照下图的“毕业-在数据中心及IT前沿技术领域成为卓越的工程师和架构师”；
+• 6，参照下图的“毕业-在数据中心及IT前沿技术领域成为卓越的工程师和架构师”。
 
 通过CCIE-DC的LAB考试之后，开启新篇章，此刻，你能：
 
