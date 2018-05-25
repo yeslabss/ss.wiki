@@ -5,7 +5,7 @@
 
 • 学科简述，【概述】，【课程对象】，【入学要求】，【学习后能力具备】
 
-• 知识体系及服务流程，【课程体系】，【课表】，【课程家平台助力】，【名师坐镇】
+• 课程体系，【大纲】，【课表】，【课程家平台助力】，【名师坐镇】
 
 • CCIE考试指南，【考试拓扑及分析】，【DC1全真环境】，【DC2全真环境】，【如何备考】
 
@@ -51,9 +51,9 @@
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_current_gap.png)
 
-* ## 知识体系及服务流程
+* ## 课程体系
 
-【课程体系】
+【大纲】
 
 整个思科DC2.0的课程知识体系由三大部分构成，分别是基础部分（CCNA），高级部分（CCNP/CCIE），以及扩展部分（CCNP/CCIE）。
 
@@ -61,7 +61,7 @@
 
 • 基础部分
 
-SKSZ01：数据中心概述。核心内容：数据中心的发展趋势、规划设计、以及技术升级。
+SKSZ01：数据中心概述。核心内容：数据中心的发展趋势、规划设计、以及技术特性。
 
 SKSZ02：网络及存储基础。核心内容：数据中心网络基础、存储基础、以及计算基础。
 
@@ -77,11 +77,11 @@ SKSZ06：存储网络架构及服务。核心内容：存储架构（网络）�
 
 • 扩展部分
 
-SKSZ07：虚拟化及自动化实现。核心内容：NXOS的虚拟化实现、NEXUS系列产品架构、SDN/ACI技术入门。
+SKSZ07：虚拟化及自动化实现。核心内容：NEXUS系列产品架构、SDN技术入门、ACI技术入门。
 
 SKSZ08：SDN/ACI技术精讲。核心内容：ACI架构分析、ACI设计与部署、ACI高级应用指南。
 
-SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操作、UCS Central概念、以及UCS Director操作。
+SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操作、UCS Central部署及操作、以及UCS Director部署及操作。
 
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_strategy.png)
 
