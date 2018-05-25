@@ -92,17 +92,19 @@ SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操
 |课程|教材|实验|
 --|--|--|
 基础部分|（DC CCNA）
-第一周<br>SKSZ01<br>数据中心概述|BRKCRT-1602（DC-CCNA概要）<br>BRKDCN-2218（数据中心设计）|Lab01-安装单机版的N9K模拟器
+第一周<br>SKSZ01<br>数据中心概述|BRKCRT-1602（DC-CCNA概要）<br>BRKDCT-2218（数据中心网络设计）|Lab01-安装单机版的N9K模拟器
 第二周<br>SKSZ02<br>网络及存储基础|DCICN6（数据中心网络入门）|Lab02-安装UCSPE
-第三周<br>SKSZ03<br>虚拟化及自动化基础|DCICT6（数据中心技术入门）|Lab03-安装EVE，测试FabricPath<br>考试导航：DC2.0考试Overview
+第三周<br>SKSZ03<br>虚拟化及自动化基础|DCICT6（数据中心技术入门）<br>BRKCCIE-3644（CCIE-DC）|Lab03-安装EVE，测试FabricPath<br>
 高级部分|（DC CCNP/CCIE）
 第四周<br>SKSZ04<br>数据中心技术架构|DCII6（数据中心技术架构）<br>BRKDCT-2378（vPC最佳实践）<br>BRKDCT-2134（OTV解决方案）<br>BRKIPM-1261（组播介绍）|Lab04-在EVE中搭建拓扑测试OTV
-第五周<br>SKSZ05<br>VXLAN技术精讲|BRKDCT-2049（OTV技术原理）<br>BRKDCN-2404（VXLAN部署）<br>BRKDCN-3378（VXLAN详解）<br>LTRDCT-2223（VXLAN案例化展示）|Lab05-在EVE拓扑中练习VXLAN部署
-第六周<br>SKSZ06<br>存储网络架构及服务|DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|Lab06-在EVE拓扑中练习VXLAN-EVPN部署<br>考试导航：DC2.0考试中的LAN/SAN部分讲解
+第五周<br>SKSZ05<br>VXLAN技术精讲（精华课程）|BRKDCT-2049（OTV技术原理）上周复习<br>BRKDCN-2404（VXLAN部署）<br>BRKDCN-2949（VXLAN及EVPN详解）|Lab05-在EVE拓扑中练习VXLAN部署
+第六周<br>SKSZ06<br>存储网络架构及服务|LTRDCT-2223（VXLAN配置展示）<br>DCII6（数据中心技术架构）<br>BRKCCIE-3351（存储网络考点）|Lab06-在EVE拓扑中练习VXLAN-EVPN部署
 扩展部分|（DC CCNP/CCIE）
-第七周<br>SKSZ07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
-第八周<br>SKSZ08<br>SDN/ACI技术精讲|BRKACI-1001（ACI入门）<br>BRKACI-3101（ACI深入讨论）<br>BRKACI-2345（ACI部署实现）|Lab08-在DCLOUD上完成ACI的高级实验
-第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-1005（UCS Architecture）<br>BRKINI-2025（UCS网络深化）<br>CTHINI-1005（UCS管理）<br>BRKINI-2205（UCS Central）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署<br>考试导航：DC2.0考试中的ACI/UCS部分讲解
+第七周<br>SKSZ07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
+第八周<br>SKSZ08<br>SDN/ACI技术精讲（精华课程）|BRKACI-1001（ACI入门）<br>BRKACI-2345（ACI部署实现）<br>BRKACI-3101（ACI深入讨论）|Lab08-在DCLOUD上完成ACI的高级实验
+第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）补充BRKINI-1005（UCS Architecture）<br>BRKINI-2205（UCS Central实现管理）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
+IE备考衔接阶段|（DC CCIE）
+第十周<br>总复习|1，LAB考试分析<br>2，备考方式介绍<br>3，备考流程介绍
 
 【课程家平台助力】
 
