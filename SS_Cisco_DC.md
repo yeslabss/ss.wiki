@@ -269,6 +269,8 @@ IE备考衔接阶段|（DC CCIE）
 
 • 前沿技术选修课，SDN/DNA、人工智能、大数据、云计算等领域的知识应有尽有，满足广大发烧友对技术无止境的追求。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_aci_automation.png)
+
 【值得信任的老师】
 
 跟着精英老师团队，让你更快证明自我价值，完成蜕变：
@@ -287,7 +289,6 @@ IE备考衔接阶段|（DC CCIE）
 
 官网网址：[www.yeslab.net](www.yeslab.net)
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_aci_automation.png)
 
 
 
