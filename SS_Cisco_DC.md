@@ -175,7 +175,7 @@ IE备考衔接阶段|（DC CCIE）
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz03.png)
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/微信截图_kcj_sksz04.png)
 
-* ## CCIE考试指南
+* ## 考试指南
 
 【考试介绍】
 
@@ -233,7 +233,7 @@ IE备考衔接阶段|（DC CCIE）
   
   https://www.cisco.com/c/zh_cn/training-events/career-certification/career-paths/ccie/payment.html
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
 
 * ## 现在就来加入
 
@@ -270,7 +270,7 @@ IE备考衔接阶段|（DC CCIE）
 ![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_aci_automation.png)
 
 
-![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_more_advantages.png)
+
  
 
 
@@ -280,6 +280,7 @@ IE备考衔接阶段|（DC CCIE）
 
 YESLAB-老余，DC1.0/2.0考试均为一次PASS，DC2.0的考试在国内考场首先取得突破，同时也是思科面向数据中心级别以及面向企业应用级别SDN培训的指定讲师（深刻理解并掌握ACI架构及DNA架构）。并能融会贯通各个厂家的数据中心解决方案，更是国内首批华为数据中心HCIE的拥有者及专业级别讲师，（承担大量思科华为官方专业教材的编著和审校工作）。
 
+![](https://github.com/yeslabss/ss/blob/master/Cisco-DC/images/DC_then_grow.png)
 
 【联系方式】
 
