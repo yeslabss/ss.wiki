@@ -100,7 +100,7 @@ SKSZ09：数据中心统一计算部署。核心内容：UCS Manager部署及操
 扩展部分|（DC CCNP/CCIE）
 第七周<br>SKSZ07<br>虚拟化及自动化实现|DCVAI6（数据中心虚拟化及自动化实现）<br>BRKARC-3470（N7K架构讲解）<br>BRKDCT-3640（N9K架构讲解）<br>BRKRST-1014（SDN入门）|Lab07-在DCLOUD上练习ACI的基本构建
 第八周<br>SKSZ08<br>SDN/ACI技术精讲（精华课程）|BRKACI-1001（ACI入门）<br>BRKACI-2345（ACI部署实现）<br>BRKACI-3101（ACI深入讨论）|Lab08-在DCLOUD上完成ACI的高级实验
-第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>补充BRKINI-1005（UCS Architecture）<br>BRKINI-2205（UCS Central实现管理）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
+第九周<br>SKSZ09<br>数据中心统一计算部署|DCUCI6（数据中心统一计算部署）<br>BRKCOM-1001（UCS基础）<br>BRKINI-2025（UCS网络深化）<br>BRKINI-2205（UCS Central实现管理）|Lab09-在UCSPE上练习Service Profile的部署<br>Lab10-在DCLOUD上练习UCS Director的部署
 IE备考衔接阶段|（DC CCIE）
 第十周<br>总复习|1，LAB考试分析<br>2，备考方式介绍<br>3，备考流程介绍
 
